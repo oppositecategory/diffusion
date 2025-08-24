@@ -1,4 +1,4 @@
-## Diffusion Models
+## Diffusion Models (WIP)
 
 PyTorch implementation of **Denoising Diffusion Probabilistic Models**  
 Ho, Jain, Abbeel (NeurIPS 2020).
