@@ -20,11 +20,6 @@ alphas = 1 - betas
 alphas_bar = torch.cumprod(alphas,dim=0)
 ##### 
 
-if "LOCAL_RANK" in os.environ:
-    print(f"RANK={os.environ.get('RANK')} LOCAL_RANK={os.environ['LOCAL_RANK']} "
-          f"WORLD_SIZE={os.environ.get('WORLD_SIZE')} "
-          f"CUDA_VISIBLE_DEVICES={os.environ.get('CUDA_VISIBLE_DEVICES')}")
-print(f"torch.cuda.device_count()={torch.cuda.device_count()}")
 
 def ddp_setup():
     torch.cuda.set_device(int(os.environ["LOCAL_RANK"]))
